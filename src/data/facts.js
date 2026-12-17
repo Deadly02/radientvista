@@ -29,7 +29,7 @@ export const HOTEL_FACTS = {
   breakfast: TODO("Is breakfast included in room rates? Where and when is it served?"),
   airportPickup: TODO("Airport pickup: available? charge?"),
   gstInvoices: TODO("Confirm GST invoices are issued for corporate stays (and the hotel GSTIN if it should be shown)"),
-  gaMeasurementId: TODO("GA4 Measurement ID (G-XXXXXXXXXX)"),
+  gaMeasurementId: "G-DNG013NX0B",
   searchConsoleToken: TODO("Google Search Console HTML-tag verification token (content value)"),
 };
 
